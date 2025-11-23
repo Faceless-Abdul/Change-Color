@@ -9,5 +9,6 @@ var c3 = Math.floor(Math.random()*256)
 
 box.style.backgroundColor = `rgb(${c1},${c2},${c3})`
 btn.style.backgroundColor = `rgb(${c1},${c2},${c3})`
+console.log("Color Changed");
 
 })
